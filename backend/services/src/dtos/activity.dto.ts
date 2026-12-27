@@ -178,7 +178,7 @@ export class ActivityDto {
 	@ApiProperty()
 	endYear: number;
 
-	// ML - commented this orignial one out
+	// ML - commented this original one out
 	//@IsNumber()
 	//@ApiProperty()
 	//startYear: number;

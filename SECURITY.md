@@ -2,7 +2,7 @@
 
 ## 🌐 Supported Versions
 
-This is the list of versions of `Digitial Transparency System` which are currently being supported with security updates.
+This is the list of versions of `Digital Transparency System` which are currently being supported with security updates.
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -11,7 +11,7 @@ This is the list of versions of `Digitial Transparency System` which are current
 
 ## 🚨 Reporting a Vulnerability
 
-The United Nations Development Programme (UNDP) takes the security of our software products seriously. If you believe you have found a security vulnerability in the Digitial Transparency System software, please report it to us as described below.
+The United Nations Development Programme (UNDP) takes the security of our software products seriously. If you believe you have found a security vulnerability in the Digital Transparency System software, please report it to us as described below.
 
 ### 📮 How to Report a Vulnerability
 

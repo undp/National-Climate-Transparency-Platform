@@ -61,7 +61,7 @@ else
   echo "REACT_APP_STAT_URL environment variable not found."
 fi
 
-echo "Enviroment Variable Injection Complete."
+echo "Environment Variable Injection Complete."
 
 
 exec "$@"
