@@ -1,6 +1,6 @@
 # Sample Terms of Reference
 The TOR can be further specified if national details are known, e.g. about the NDC management tool. 
-These worksteps can also be intergrated with larger TORs, especially TORs covering wider NDC management / transparency. Below are sample phrases that may be used. Generally a vendor (firm) or a group of individual consultant are encouraged, as the required skills vary. 
+These worksteps can also be integrated with larger TORs, especially TORs covering wider NDC management / transparency. Below are sample phrases that may be used. Generally a vendor (firm) or a group of individual consultant are encouraged, as the required skills vary. 
 
 ## 1. Installation
 The following work steps are suggested for the national implementation of the DPG carbon registry in any country.
@@ -22,14 +22,14 @@ The following work steps are suggested for the national implementation of the DP
 	- integration with existing NDC management tools (if applicable) [API]
 	- adjustment of user types to national requirements
 	- creation of government accounts
-	- status page for monitoring uptime, utlizing https://github.com/undp/carbon-registry-status 
+	- status page for monitoring uptime, utilizing https://github.com/undp/carbon-registry-status 
 	- *(Deliverable: Fully localized Carbon Registry running on staging (test) environment & productive (live) environment)*
  
 - Build carbon credit calculators for locally-determined sectors & according to local regulations. Referencing https://github.com/undp/carbon-registry/tree/main/libs/carbon-credit-calculator . Push new calculators to main codebase.
 - [Optional] Creation of new features / modules. Reporting update on https://github.com/undp/carbon-registry/tree/main/modules.
 - - Successful end-to-end test of the registry. This test needs to cover the full lifecycle of one dummy project including at least project creation, authorization, implementation, MRV, issuance and transfer. 
 *(Deliverable: Test Report)*
-- Creation of a nationally appropriate signup proceedure for non-government accounts
+- Creation of a nationally appropriate signup procedure for non-government accounts
 - Hand over to official government use
 *(Deliverable: Government Acceptance. Source code submission (ideally on `GitHub`) approved.)*
 - Testing: Security, Privacy, Accessibility, Performance, Load. *(Deliverable: 3rd party and/or automated tests.)*

@@ -858,7 +858,7 @@ const ActivityForm: React.FC<FormLoadProps> = ({ method }) => {
         }
         if (method === 'create') {
           // ML - we no longer want to setMtgStartYear with Parents. We will set setMtgStartYear when the user create the Activity
-          // setMtgStartYear(response.data.startYear); //TODO: remvove after testing
+          // setMtgStartYear(response.data.startYear); //TODO: remove after testing
         }
       } catch (error: any) {
         displayErrorMessage(error);

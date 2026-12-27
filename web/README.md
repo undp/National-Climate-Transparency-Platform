@@ -20,7 +20,7 @@ Open [http://localhost:3030/](http://localhost:3030/) to view it in the browser.
 
 A diamond shaped graphic element is the primary feature of the logo. Naturally, diamond contains the highest concentration of the pure carbon element. Disconnected diamond shape is also graphically representative of the letter C denoting carbon. The arrowhead represents the recycling of carbon, minimising carbon emissions. 
 
-## Color Pallette
+## Color Palette
 <br>
 <img src="./docs/colors.png" width="100%">
 
